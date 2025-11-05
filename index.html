@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Team Tracker</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: #e2e8f0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    header {
+      width: 100%;
+      background: #1e293b;
+      padding: 15px 20px;
+      text-align: center;
+      font-size: 1.6rem;
+      font-weight: 600;
+      color: #38bdf8;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    }
+
+    main {
+      width: 90%;
+      max-width: 800px;
+      background: #1e293b;
+      margin-top: 40px;
+      border-radius: 12px;
+      padding: 30px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+
+    h2 {
+      color: #38bdf8;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input, textarea, select, button {
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+      outline: none;
+      font-size: 1rem;
+    }
+
+    input, textarea, select {
+      background: #334155;
+      color: #e2e8f0;
+    }
+
+    button {
+      background: #38bdf8;
+      color: #0f172a;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #0ea5e9;
+    }
+
+    .section {
+      margin-top: 30px;
+    }
+
+    .footer {
+      margin-top: auto;
+      padding: 15px;
+      text-align: center;
+      color: #94a3b8;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+  <header>Team Tracker</header>
+
+  <main>
+    <section>
+      <h2>Employee Login</h2>
+      <form id="loginForm">
+        <input type="text" id="username" placeholder="Enter Username" required />
+        <input type="password" id="password" placeholder="Enter Password" required />
+        <button type="submit">Login</button>
+      </form>
+    </section>
+
+    <section class="section">
+      <h2>Daily Goals & Performance</h2>
+      <form id="goalForm">
+        <textarea placeholder="Enter today's goals..." required></textarea>
+        <select required>
+          <option value="">Select Performance Rating</option>
+          <option>Excellent</option>
+          <option>Good</option>
+          <option>Average</option>
+          <option>Poor</option>
+        </select>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+    <section class="section">
+      <h2>Task Assignment (Admin)</h2>
+      <form id="taskForm">
+        <input type="text" placeholder="Enter employee name" required />
+        <textarea placeholder="Assign task details..." required></textarea>
+        <button type="submit">Assign Task</button>
+      </form>
+    </section>
+  </main>
+
+  <div class="footer">
+    © 2025 Team Tracker | Built with 💻 and ☁️ AWS + MongoDB
+  </div>
+
+  <script>
+    // Basic form handlers
+    document.getElementById('loginForm').addEventListener('submit', e => {
+      e.preventDefault();
+      alert('Login feature is not active on static site.');
+    });
+
+    document.getElementById('goalForm').addEventListener('submit', e => {
+      e.preventDefault();
+      alert('Daily goal submitted successfully!');
+    });
+
+    document.getElementById('taskForm').addEventListener('submit', e => {
+      e.preventDefault();
+      alert('Task assigned successfully!');
+    });
+  </script>
+</body>
+</html>
